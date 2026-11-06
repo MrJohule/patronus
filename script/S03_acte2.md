@@ -25,8 +25,8 @@ Support exact à préciser.
 
 Avec ça, ça devrait le faire !
 
-Ça, c'est des croquis préparatoires pour le troisième film... l'équipe graphique s'en servait pour chercher la forme des Patronus.
-S'il y a bien quelque chose de magique, ce sont bien les Patronus !
+Ce sont des croquis préparatoires utilisés pour le troisième film... l'équipe graphique s'en servait pour chercher la forme des Patronus.
+S'il y a bien quelque chose qui puisse représenter la magie, c'est bien les Patronus !
 
 Ok, on recommence. Là on en a douze.
 
@@ -68,7 +68,10 @@ Il place le Patronus du spectateur en 7ème position à partir du haut du paquet
 
 > *Il se recentre — ton méthodique, presque clinique.*
 
-Hum... Concentre-toi sur ton Patronus. Imagine-le en vrai — pas la carte, *ton* Patronus.
+Alors, si on admet que la magie puisse exister, comment on ferait ?
+Je te propose un truc :
+Toi, tu te concentres sur ton Patronus. Imagine-le en vrai — pas la carte, *ton* Patronus.
+Et moi, j'essaie de ressentir quelque chose...
 
 > *Accent tonique sur "ton".*
 > *Il prend les 4 premières cartes, légèrement éventaillées faces cachées. Il tente de ressentir quelque chose, il les sous-pèse presque.*
@@ -77,11 +80,12 @@ Mouais... rien.
 
 > *Il prend les 4 suivantes, reproduit le même rituel.*
 
-Ah, attends... peut-être...
+Ah, attends... peut-être... Je ressens comme une sorte de picotement...
 
 > *Il se concentre sur les 4 dernières avec la même attention.*
 
-Non... je crois bien sentir quelque chose avec celui-ci !
+Et là, ... Non...
+Non non, je pense que c'est avec celui-ci !
 
 ```
 Le paquet du milieu est retourné face en l'air sur le dernier paquet tenu en main gauche (lui face en bas).
@@ -92,18 +96,24 @@ Emsley 3 pour 4 du petit paquet restant, en citant les 4 Patronus mais sans mont
 
 Ok, tu ne me dis rien — j'ai l'impression que ton Patronus pourrait être ici...
 
-C'est très curieux... je suis sûr d'avoir effectivement ressenti quelque chose avec ce paquet, mais ça ne semble pas être suffisant...
-
 Est-ce que ton Patronus fait partie de ces 4 là ?
 
 > *Réponse positive du spectateur.*
 > *Il pose le petit paquet face en bas.*
 
+C'est très curieux... je suis sûr d'avoir effectivement ressenti quelque chose avec ce paquet, mais ça ne semble pas être suffisant...
+
 ```
 Support à définir — intégrera peut-être un mécanisme de production de fumée.
 ```
 
-Dans le lore du Wizarding World, il y a un élément primordial pour que le Patronus puisse se manifester...
+> *Avec le regard de quelqu'un qui vient d'avoir la bonne idée*
+
+Oh oh ! Tu sais comment on fait pour qu'un Patronus se manifeste ?
+On lance un sort ! "Expecto Patronum !"
+Et comment on lance un sort ?
+Avec une baguette magique !
+
 
 > *Il se dirige vers le présentoir à baguettes.*
 
@@ -117,6 +127,8 @@ Est-ce que tu aurais un souvenir comme ça — heureux, joyeux, un moment partic
 > *Attente de confirmation du spectateur.*
 
 Très bien. Concentre-toi sur ce souvenir, et à 3, tu lances, d'un coup de baguette, ton sort "Expecto Patronum" en direction du petit paquet de cartes !
+Vas-y, essaie !  La baguette, ton souvenir, le sort "Expecto Patronum"...
+Non ! Pas vers moi, vise les cartes !
 
 > *Le spectateur s'exécute.*
 
@@ -155,6 +167,7 @@ Suivant la mise en scène finale, ce qui suit se fait en main ou sur un support.
 > *Les yeux pleins d'étoiles, le cœur joyeux — presque ému. C'est son âme d'enfant qui refait surface, sans qu'il en soit conscient.[^1]*
 
 Hooo... là je crois qu'on tient quelque chose !...
+J'ai du mal à y croire... Soit je deviens complètement fou... soit y'a vraiment quelque chose qui vient de se passer !...
 
 > *Il marque un temps. Quelque chose change dans son regard.*
 > *La méthode laisse place à la curiosité, à l'envie d'aller plus loin.*

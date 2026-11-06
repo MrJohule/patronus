@@ -13,6 +13,8 @@ Rien de malsain j'vous rassure, plutôt pour savoir ce que les gens ont vraiment
 
 Ça ne vous a jamais tenté ?!
 
+J'ai envie de tenter le coup !
+
 > *Il observe les réactions du public.*
 
 ```
@@ -26,11 +28,11 @@ Cette personne répondra naturellement quand il s'adressera à elle pour le choi
 La Pensine et ses accessoires (mouchoir en tissu et flacon) sont dans un coffret en bois aux allures anciennes — mystérieux mais pas ostentatoire.
 ```
 
-Elle n'est pas mise en avant dans cette expo à sa juste valeur !
+Dommage qu'elle ne soit pas mise en avant dans cette expo à sa juste valeur !
 
 > *Il prend le coffret.*
 
-Dommage qu'ils n'aient pas réussi à retrouver celle que l'on voit dans les films...
+Bon ils n'ont pas réussi à retrouver celle que l'on voit dans les films...
 
 > *Il ouvre le coffret.*
 
@@ -38,7 +40,7 @@ Mais ça reste tout de même celle que l'acteur de Dumbledore utilisait pour ré
 
 > *Il sort la Pensine et la montre à tous.*
 
-La Pensine...
+C'est une Pensine...
 
 > *Il la repose et se dirige vers les livres.*
 
@@ -135,6 +137,7 @@ Il récupère secrètement le marque-page.
 
 ...
 
+Je ne sais pas trop comment m'y prendre... humm...
 Détends-toi, remémore-toi ce qu'il vient de se passer : tu as le livre devant les yeux, tu parcours la première ligne, et là, un mot te saute aux yeux.
 Concentre-toi, tu l'as ?!...
 
@@ -149,16 +152,20 @@ Exemple : "C'est un mot long, 2... non 3 syllabes, c'est bien ça... C'est un <l
 > *Avec un mélange d'étonnement et d'émerveillement.*
 
 Ça fonctionne... C'est comme si j'avais lu ce mot moi-même !...
+Il y avait la page, et comme si je zoomais sur la première ligne, avec une sorte de flou tout autour, et enfin le mot, ton mot : [le mot en question] !
+
+
 
 ...
 
 > *Il reprend son souffle et se recentre. Son regard se tourne vers le spectateur A.*
 
 À nous...
+C'est l'heure du grand saut ! Est-ce que je vais être capable de me plonger dans tes pensées pour découvrir la scène que tu as lue ?...
 
 > *Il se dirige vers le spectateur A et s'arrête en chemin au niveau de la Pensine. Il saisit la Pensine et une baguette magique.*
 
-Je vais te demander de te replonger mentalement dans ta lecture de tout à l'heure, que tu revives la scène que tu as lue.
+Je vais te demander de te replonger mentalement dans ta lecture de tout à l'heure, que tu revives la scène que tu viens de lire.
 Pendant ce temps, je vais tenter de capturer ta pensée avec la baguette pour la mettre dans la Pensine.
 
 > *Avec un léger doute se voulant rassurant — sourire gêné presque imperceptible.*
@@ -198,15 +205,15 @@ Je sens… beaucoup d'excitation. Du bruit, de l'agitation. On est dehors — il
 
 > *Confirmation de A.*
 
-Il se passe quelque chose de rapide. Très rapide. On est en mouvement — en l'air.
+Il se passe quelque chose de rapide. Très rapide. Je suis en mouvement — en l'air !
 
 > *Confirmation.*
 
-C'est un match. Le premier… c'est le premier match de Quidditch.
+C'est un match. Le premier… c'est le premier match de Quidditch !
 
 > *Confirmation.*
 
-On cherche quelque chose. On le voit — le Vif d'Or. On n'est pas seul à le poursuivre.
+Je cherche quelque chose. Je le vois — le Vif d'Or. Je ne suis pas le seul à le poursuivre.
 
 > *Confirmation.*
 
@@ -223,19 +230,19 @@ Je sens… de la douleur. Beaucoup de douleur. On est au sol — dehors, il y a 
 
 > *Confirmation de A.*
 
-Des exclamations. De l'inquiétude autour. Quelque chose s'est passé — une blessure.
+Des exclamations. De l'inquiétude autour. Quelque chose s'est passé — une blessure. Ouhh... j'ai mal au bras !...
 
 > *Confirmation.*
 
-On est sur un terrain de Quidditch. Fred et Georges sont là — ils s'occupent de quelque chose… un Cognard.
+Je suis sur le terrain de Quidditch. Fred et Georges sont là — ils s'occupent de quelque chose… un Cognard je crois.
 
 > *Confirmation.*
 
-Quelqu'un intervient. Le professeur Lockhart. Et ça… ça n'est pas rassurant.
+Quelqu'un arrive. Le professeur Lockhart. Et ça… ça ne me plait pas.
 
 > *Confirmation.*
 
-La douleur disparaît. Un soulagement… mais non. Les os aussi ont disparu.
+Qu'est-ce qu'il se passe, je ne sens plus rien. La douleur disparaît. Je ne sens plus mon bras. Les os aussi ont disparu !...
 
 > *Silence.*
 
@@ -248,7 +255,7 @@ On est dans les airs. Ça va vite — il fait froid. Très froid.
 
 > *Confirmation de A.*
 
-On est sur un balai. C'est un match de Quidditch — et on cherche quelque chose.
+Je suis sur un balai. C'est un match de Quidditch — et je cherche quelque chose.
 
 > *Confirmation.*
 
@@ -256,11 +263,12 @@ Le Vif d'Or. Il y a quelqu'un d'autre en face — il faut aller plus vite. Cho.
 
 > *Confirmation.*
 
-Et puis… quelque chose change. Un froid différent — pas la météo. Des Détraqueurs. Un sort de Patronus.
+Et puis… quelque chose change. Un froid différent — c'est pas la météo. Des Détraqueurs !
+Un sort de Patronus.
 
 > *Confirmation.*
 
-Malgré tout… le Vif d'Or. Attrapé. Et puis plus rien — connaissance perdue.
+Malgré tout… le Vif d'Or. Je l'ai ! Et puis plus rien — j'ai perdu connaissance.
 
 > *Silence.*
 
@@ -272,9 +280,12 @@ Whoua... c'était bien la scène du... `[identification en 2-3 mots du moment du
 
 > *Confirmation du spectateur A.*
 
+C'était très étrange, j'ai vécu ce que l'on peut ressentir quand on est plongé dans sa lecture !...
+
 > *Son regard passe plusieurs fois du spectateur à la fiole. Il la tient maintenant précieusement contre lui.*
 > *Avec une sincérité désarmante — touché d'avoir pu vivre une expérience pareille.*
 
+C'est dingue !...
 Merci pour ce partage.
 
 ...
@@ -282,7 +293,8 @@ Merci pour ce partage.
 > *Il remet la Pensine et la fiole délicatement dans leur coffret et le range.[^1]*
 > *Ce faisant, il murmure pour lui-même — intonation basse, pensée qui s'échappe :*
 
-Je crois qu'il va falloir que je repense à pas mal de choses...
+Moi, qui prenais mon prédécesseur pour le fou du bus de l'expo ! Finalement il avait raison d'une certaine manière...
+Après tout ce qu'on vient de vivre ici et maintenant, je crois qu'il va falloir que je revois ma conception des choses...
 
 ## Épilogue
 
