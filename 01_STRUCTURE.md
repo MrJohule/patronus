@@ -107,37 +107,50 @@ Le personnage va chercher les livres. Ce n'est plus une expérience — c'est un
 ---
 
 ## ACTE III — EXPLORER
-*La Pensine*
+*La Pensine & Le Retourneur de Temps*
 
-**Objectif** : Abandon progressif du cadre rationnel. Le phénomène n'est plus individuel — il traverse plusieurs personnes simultanément.
+**Objectif** : Abandon progressif du cadre rationnel. Le phénomène n'est plus individuel — il traverse deux spectateurs simultanément.
 
-**Posture du personnage** *(sous-texte)* : la brèche ouverte en Acte II ne s'est jamais refermée — elle s'élargit. Son âme d'enfant prend progressivement le dessus. Il n'est plus dans le contrôle, il est dans l'envie.
+**Posture du personnage** *(sous-texte)* : la brèche ouverte en Acte II ne s'est jamais refermée — elle s'élargit. Grisé par le succès du Patronus, il tente d'abord de forcer la télépathie avec son esprit d'adulte et heurte un mur cognitif franc. C'est en lâchant prise grâce à la métaphore du Retourneur de Temps qu'il réveille son âme d'enfant, réussit la lecture du mot isolé, puis constate qu'une scène entière dépasse les capacités du cerveau humain, justifiant enfin la sortie de la Pensine.
 
-**Ce que le public voit** : il a presque l'air de s'amuser — une légèreté, une naïveté nouvelle.
+**Ce que le public voit** : il commence avec un désir d'enfant affirmé, se heurte honnêtement au vide (pas de magie facile ni d'illusionnisme de cabaret), prend du recul avec un objet de la collection (le Retourneur de Temps), trouve le déblocage intérieur, puis franchit le seuil ultime avec la Pensine.
 
-**Déroulé** :
-1. Il évoque la Pensine — pourquoi elle l'a toujours fasciné, le pont entre lire dans une tête et lire dans un souvenir. Le moment est venu d'essayer.
-2. Présentation des livres — choix du tome et de la page par le spectateur A
-3. Léger doute — *"en suis-je réellement capable ?"* — décision de commencer petit
-4. Choix d'un mot, librement, par le spectateur B
-5. Révélation du mot — premier succès, sobre et ravi : la "chauffe"
-6. La confiance gagnée donne l'évidence : il peut maintenant aller plus loin — vers le souvenir entier de A, via la Pensine
-
-**Tâtonnement réel** : la lecture de la scène entière résiste un instant — pas un échec, une limite naturelle qui justifie le recours pleinement assumé à la Pensine.
+**Déroulé chronologique** :
+1. **Évocation du rêve d'enfant** : Il confie son fantasme de toujours — pouvoir lire dans les pensées. Pas pour espionner, pour savoir ce que les gens ont vraiment au fond d'eux.
+2. **Présentation des livres** : Choix du tome et de la page par le spectateur A (forçage). A commence à lire et s'imprégner silencieusement de la scène (Quidditch).
+3. **Le tour de chauffe avec B** : Pendant que A lit, l'Agent se tourne vers B pour choisir librement un mot isolé de la première ligne.
+4. **L'Échec inaugural (Le mur cognitif de l'adulte)** :
+   - L'Agent tente une télépathie frontale brute par pure volonté de contrôle.
+   - Silence de concentration... Il ouvre les yeux, déstabilisé : *« Rien. Le noir complet. Mon cerveau essaie de déduire avec des statistiques ou la première lettre... Je force, et dès que j'essaie de contrôler, le signal disparaît. »*
+5. **Le Retourneur de Temps (Déclencheur métaphorique)** :
+   - Présent dès le début sur la table parmi les objets de la collection.
+   - En plein doute, son regard croise le sablier. Il le prend et le fait tourner machinalement entre ses doigts, sans chercher à l'utiliser magiquement.
+   - C'est le geste physique qui agit comme une métaphore intime : *« Quand j'étais gamin, je ne calculais rien. Je ne cherchais pas le truc. J'y croyais, c'est tout. Il faut que je désapprenne à penser comme un adulte. »*
+6. **Seconde tentative avec B (Posture d'enfant)** :
+   - Attitude corporelle détendue, regard franc.
+   - Révélation éclatante et exacte du mot retenu par B ! Soulagement et émerveillement partagés dans la salle.
+7. **Pivot vers A & Arrivée de la Pensine** :
+   - L'Agent se tourne vers A, qui a terminé sa lecture.
+   - Phrase de pivot :  
+     > *« Attendez... ce n'était que l'échauffement. Maintenant, on passe au vrai souvenir. »*
+   - Constat de la limite d'échelle : capter un mot isolé est une étincelle de l'esprit, mais une scène entière (le vent, les cris, les couleurs, dix personnages) dépasse la mémoire humaine. Il faut un réceptacle physique.
+8. **Matérialisation & Entonnoir** :
+   - L'Agent va chercher la Pensine (bol d'eau) et la fiole.
+   - Extraction à la baguette depuis la tête de A vers l'eau.
+   - Révélation progressive en entonnoir de la scène de Quidditch (climax du spectacle).
 
 **Arc du personnage**
 ```
-Désir avoué (la Pensine) → Présentation des livres (choix du tome, page — A) → Doute, décision de commencer petit → Échauffement réussi (le mot) → Confiance gagnée → Plongée dans la Pensine → Vertige → Émerveillement partagé
+Désir avoué (lire les pensées) → Lancement de A (lecture du livre) → Pivot vers B (mot isolé) → Échec franc (mur cognitif adulte) → Doute & manipulation machinale du Retourneur de Temps → Déblocage (retour à l'enfance) → Réussite du mot de B → Pivot ("ce n'était que l'échauffement") → Limite d'échelle humaine → Arrivée de la Pensine → Matérialisation de l'eau → Entonnoir Quidditch → Vertige & accomplissement
 ```
 
 **Résultat attendu**
-- Le public a vécu une expérience, pas assisté à un show
-- Le personnage est resté cohérent de bout en bout
-- Aucune "magie" n'a été nommée, démontrée, revendiquée
-- La logique du monde reste ouverte
+- Le public a vécu une véritable aventure initiatique avec un creux dramatique (l'échec) qui rend la victoire finale éclatante
+- Le personnage est resté d'une honnêteté totale (pas de fausse erreur théâtrale)
+- La Pensine arrive au moment exact de sa nécessité organique
+- Le Retourneur de Temps est justifié comme pont poétique vers l'enfance
 
 > 📋 Chronologie détaillée — voir `routines/R03_pensine.md`
-> ⚠️ La chronologie de R03 devra être révisée : l'aveu sur la Pensine précède désormais la présentation des livres.
 
 ---
 
@@ -171,6 +184,7 @@ De sa main ainsi libérée, il porte lentement son index à ses lèvres avec un 
 |---|---|---|
 | Transition I → II | Contrôle, rigueur, méthode | *"D'accord. On va faire ça correctement."* |
 | Transition II → III | Curiosité, lâcher prise, enfance | *"Il y a un truc que j'ai toujours voulu essayer..."* |
+| Pivot B → A (Acte III) | Dépassement d'échelle, entrée Pensine | *"Attendez... ce n'était que l'échauffement. Maintenant, on passe au vrai souvenir."* |
 | Fin de l'Acte III | Vertige doux, satisfaction | *"Je crois qu'il va falloir que je repense à pas mal de choses..."* |
 
 ---
@@ -192,9 +206,10 @@ De sa main ainsi libérée, il porte lentement son index à ses lèvres avec un 
 | Présentoir à jeux de cartes | I | Visible dès l'entrée |
 | 12 cartes Patronus | II | À créer — format et visuel à définir |
 | Présentoir à baguettes | II + III + Épilogue | Plusieurs baguettes Wizarding World |
+| Retourneur de Temps | III | Présent dès le début sur la table de collection, manipulé machinalement |
 | 3 tomes HP poche (Folio Junior) | III | T1 n°899 / T2 n°961 / T3 n°1006 |
 | 3 marque-pages transparents | III | Positionnés sur les pages fixes |
-| Pensine (bol d'eau chinois) | III | Sur l'étagère dès l'entrée, jamais désignée |
+| Pensine (bol d'eau chinois) | III | Sur l'étagère dès l'entrée, prise au pivot B → A |
 | Fiole | III | Pour le transfert de l'eau |
 
 ### Objets de décor (diversité)
@@ -204,42 +219,3 @@ De sa main ainsi libérée, il porte lentement son index à ses lèvres avec un 
 - [ ] Cadres secondaires
 - [ ] Autres jeux de cartes
 - [ ] Objets issus des films / séries HP
-
----
-
-## 💡 PISTES D'ÉVOLUTION NARRATIVE (EN INCUBATION)
-
-> **Problématique identifiée** : Actuellement, le spectacle présente une progression magique linéaire sans accroc (100 % de réussite technique en Actes I, II et III). Dans un arc initiatique (le Voyage du Héros), l'absence d'obstacle ou de mise en échec affaiblit l'enjeu dramatique et prive le climax final (la Pensine) de son relief émotionnel.
-> Deux pistes complémentaires sont à l'étude pour intégrer un échec signifiant sans alourdir le triptyque :
-
-### Piste 1 : L'Échec Inaugural de l'Acte III (L'Hubris de l'Agent)
-*Positionnement : En ouverture de l'Acte III, avant la présentation des livres et de la Pensine.*
-
-* **Le besoin dramaturgique** : Briser l'illusion de facilité. Empêcher l'Agent de devenir un « magicien qui sait tout faire ». Marquer l'étape de l'Épreuve du Doute / Nuit Noire de l'Âme.
-* **La mécanique scénique** :
-  1. Après le succès troublant du Patronus (Acte II), l'Agent est grisé par ce qu'il vient de vivre. Son enthousiasme dépasse la prudence : il imagine pouvoir lire directement dans les pensées d'autrui par pure force de volonté mentale.
-  2. Il tente une télépathie frontale brute, sans aucun objet, face au spectateur A.
-  3. **L'Échec net** : Silence de concentration... Il annonce avec conviction un mot ou une image mentale $\rightarrow$ Le spectateur répond par la négative (*« Non, pas du tout »*).
-  4. **Le retour d'humilité** : Grosse douche froide. Le doute s'installe. L'Agent redescend sur terre avec un sourire désarmant :  
-     > *« Évidemment... Qu'est-ce que je m'imaginais ? Je ne suis pas télépathe. Je suis gardien de musée. »*
-* **L'impact narratif** : C'est cet échec cuisant qui justifie viscéralement la **Pensine** :  
-  > *« Tout seul, c'est impossible. Mais dans ce lieu, il existe un objet qui a été conçu précisément pour recueillir ce qu'on ne peut pas voir... »*  
-  La Pensine n'est plus un accessoire opportuniste : elle devient le catalyseur indispensable sans lequel l'homme ordinaire échoue.
-* **L'impact spectateur** :
-  - Disparition de toute posture condescendante ou performative.
-  - Montée en tension dramatique (le public s'inquiète pour lui, l'empathie est totale).
-  - Soulagement et émerveillement décuplés lorsque la scène de Quidditch émerge enfin dans l'eau.
-
-### Piste 2 : Le Retourneur de Temps comme Outil de la Seconde Chance
-*Positionnement : Outil de secours poétique en cas de blocage ou d'échec sur une expérience.*
-
-* **Le besoin dramaturgique** : Donner une justification scénique et narrative forte au Retourneur de Temps (déjà répertorié parmi les objets clés du Wizarding World).
-* **La mécanique de seconde chance** :
-  1. Une tentative échoue explicitement (mauvaise carte, prédiction discordante, blocage).
-  2. L'Agent refuse de tricher ou de dissimuler l'erreur. Il constate l'impasse.
-  3. Il se tourne vers le Retourneur de Temps exposé sur l'étagère :  
-     > *« Dans ce monde, le présent n'est peut-être qu'une des versions de l'histoire... »*
-  4. Il active le sablier (fond sonore de tic-tac inversé ou respiration).
-  5. La seconde tentative réussit d'une façon impossible qui révèle que l'échec initial était en réalité un jalon nécessaire et prédestiné de la boucle temporelle.
-* **L'impact narratif** : Écho direct au Tome 3 (*Le Prisonnier d'Azkaban*). Interroge les lois du destin, du temps et du libre arbitre.
-* **L'impact spectateur** : Effet vertigineux (*« mindfuck »* temporel). Le malaise initial de l'échec se métamorphose en une sidération intellectuelle et poétique.

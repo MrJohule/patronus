@@ -22,7 +22,7 @@
 | Document | Statut | Notes |
 |---|---|---|
 | `00_BIBLE.md` | ✅ v2 validée | Vision, personnage, règles du monde, arc narratif (recentrée) |
-| `01_STRUCTURE.md` | ✅ v2 validée | Découpage par acte, transitions, fil narratif verbal, scénographie complète |
+| `01_STRUCTURE.md` | ✅ v2 validée | Découpage par acte, Acte III avec échec adulte, Retourneur métaphorique et pivot Pensine |
 | `AGENTS.md` | ✅ v2 validée | Méthode de travail Homme-IA, rôles, conventions d'écriture et outillage PDF (remplace CANEVAS.md) |
 | `routines/R01_cadre.md` | ✅ v2 validée | Fonction dramaturgique, déclencheur bonimenteur, cadre B+C, points critiques |
 | `script/S01_ouverture.md` | ✅ Premier jet (v2) | Prise de service, découverte public, prédécesseur, oncle Michel, déclencheur carte — conventions stabilisées |
@@ -90,7 +90,6 @@
 
 | Sujet | État | Notes |
 |---|---|---|
-| Pistes narratives (Échec initiatique & Retourneur de temps) | 💡 En incubation | Voir `01_STRUCTURE.md` section Pistes d'évolution (Option 3 & seconde chance) |
 | Objet à déterminer (exclamation "Nan mais regardez-moi ce...") | 🔲 À déterminer | Dans S01 — objet de collection Wizarding World marquant |
 | Titre du spectacle | 🔲 Non finalisé | PATRONUS retenu par défaut |
 | Liste d'objets de décor | 🔲 À compléter | Voir `01_STRUCTURE.md` section Scénographie |
