@@ -5,6 +5,13 @@
 
 ## Statut : 🔄 Premier jet complet — à affiner (v2)
 
+> [!NOTE]
+> 📝 **Note de travail (WIP — Intégration Échec, Retourneur & Report de la Pensine)** :
+> 1. **Déplacer l'introduction de la Pensine** : Ne PAS sortir le coffret/bol au début de l'acte. Démarrer uniquement sur les livres et le rêve d'enfant de lire dans les pensées.
+> 2. **Échec inaugural sur B** : Le tour de chauffe avec B échoue (blocage cognitif / adulte qui tente de forcer le contrôle).
+> 3. **Le Retourneur de Temps comme déblocage** : L'Agent manipule le sablier pour « remonter » au temps où il y croyait sincèrement sans calcul $\rightarrow$ Déblocage $\rightarrow$ Réussite éclatante du mot de B.
+> 4. **Pivot vers A & Arrivée de la Pensine** : *« Attendez... ce n'était que l'échauffement. Maintenant, on passe au vrai souvenir. »* $\rightarrow$ L'esprit humain ne pouvant stocker une scène entière, c'est à cet instant précis qu'il va chercher la Pensine comme amplificateur physique indispensable.
+
 ## La Pensine
 
 Quand j'étais enfant il m'arrivait de m'imaginer avec des super pouvoirs.  Pour les copains c'était souvent avoir une super force ou pouvoir voler, mais moi, ce qui me faisait le plus rêver c'était de pouvoir lire dans les pensées...

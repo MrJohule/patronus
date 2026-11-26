@@ -91,6 +91,7 @@ Phrase de transition (à affiner) : *[à développer]*
 
 - [ ] Texte exact de la présentation du bestiaire
 - [ ] Texte exact du "ressenti" pendant le défilement
+- [ ] **Rôle du catalyseur magique** : souligner au texte que le souvenir heureux (l'âme d'enfant) est nécessaire mais non suffisant sans la baguette pour canaliser le sort
 - [ ] Formulation de l'invitation à dire "expecto patronum"
 - [ ] Texte de la révélation finale
 - [ ] Calibration visuelle des 12 cartes Patronus

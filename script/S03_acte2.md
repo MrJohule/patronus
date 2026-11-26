@@ -107,6 +107,10 @@ C'est très curieux... je suis sûr d'avoir effectivement ressenti quelque chose
 Support à définir — intégrera peut-être un mécanisme de production de fumée.
 ```
 
+> [!NOTE]
+> 📝 **Note de travail (WIP — Rôle du catalyseur magique)** :
+> Souligner plus explicitement ici la double condition de la Bible : le souvenir heureux (l'âme d'enfant / le fait d'y croire) est le carburant nécessaire, mais il reste **insuffisant sans l'accessoire physique** (la baguette) pour canaliser et matérialiser le phénomène. L'homme seul tâtonne ; l'objet sert de pont indispensable entre l'intention intérieure et le réel.
+
 > *Avec le regard de quelqu'un qui vient d'avoir la bonne idée*
 
 Oh oh ! Tu sais comment on fait pour qu'un Patronus se manifeste ?

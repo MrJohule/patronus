@@ -98,6 +98,9 @@ Les trois pages sont choisies sur des **scènes de Quidditch** — visuelles, dy
 
 ## À affiner
 
+- [ ] **Chronologie Acte III & Report Pensine** : introduire la Pensine uniquement lors de la transition de B vers A (*« Attendez... ce n'était que l'échauffement. Maintenant, on passe au vrai souvenir. »*)
+- [ ] **Échec initial sur B** : calibrer la nature du blocage cognitif du personnage qui essaie de forcer le contrôle
+- [ ] **Le Retourneur de Temps** : intégrer l'accessoire comme outil de déblocage psychologique (retour au temps de l'enfance)
 - [ ] Texte exact de la présentation des livres
 - [ ] Formulation du forçage (naturel, pas mécanique)
 - [ ] Texte de la lecture de pensée (mot de B)
