@@ -90,6 +90,7 @@
 
 | Sujet | État | Notes |
 |---|---|---|
+| Pistes narratives (Échec initiatique & Retourneur de temps) | 💡 En incubation | Voir `01_STRUCTURE.md` section Pistes d'évolution (Option 3 & seconde chance) |
 | Objet à déterminer (exclamation "Nan mais regardez-moi ce...") | 🔲 À déterminer | Dans S01 — objet de collection Wizarding World marquant |
 | Titre du spectacle | 🔲 Non finalisé | PATRONUS retenu par défaut |
 | Liste d'objets de décor | 🔲 À compléter | Voir `01_STRUCTURE.md` section Scénographie |

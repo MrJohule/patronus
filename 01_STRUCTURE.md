@@ -204,3 +204,42 @@ De sa main ainsi libérée, il porte lentement son index à ses lèvres avec un 
 - [ ] Cadres secondaires
 - [ ] Autres jeux de cartes
 - [ ] Objets issus des films / séries HP
+
+---
+
+## 💡 PISTES D'ÉVOLUTION NARRATIVE (EN INCUBATION)
+
+> **Problématique identifiée** : Actuellement, le spectacle présente une progression magique linéaire sans accroc (100 % de réussite technique en Actes I, II et III). Dans un arc initiatique (le Voyage du Héros), l'absence d'obstacle ou de mise en échec affaiblit l'enjeu dramatique et prive le climax final (la Pensine) de son relief émotionnel.
+> Deux pistes complémentaires sont à l'étude pour intégrer un échec signifiant sans alourdir le triptyque :
+
+### Piste 1 : L'Échec Inaugural de l'Acte III (L'Hubris de l'Agent)
+*Positionnement : En ouverture de l'Acte III, avant la présentation des livres et de la Pensine.*
+
+* **Le besoin dramaturgique** : Briser l'illusion de facilité. Empêcher l'Agent de devenir un « magicien qui sait tout faire ». Marquer l'étape de l'Épreuve du Doute / Nuit Noire de l'Âme.
+* **La mécanique scénique** :
+  1. Après le succès troublant du Patronus (Acte II), l'Agent est grisé par ce qu'il vient de vivre. Son enthousiasme dépasse la prudence : il imagine pouvoir lire directement dans les pensées d'autrui par pure force de volonté mentale.
+  2. Il tente une télépathie frontale brute, sans aucun objet, face au spectateur A.
+  3. **L'Échec net** : Silence de concentration... Il annonce avec conviction un mot ou une image mentale $\rightarrow$ Le spectateur répond par la négative (*« Non, pas du tout »*).
+  4. **Le retour d'humilité** : Grosse douche froide. Le doute s'installe. L'Agent redescend sur terre avec un sourire désarmant :  
+     > *« Évidemment... Qu'est-ce que je m'imaginais ? Je ne suis pas télépathe. Je suis gardien de musée. »*
+* **L'impact narratif** : C'est cet échec cuisant qui justifie viscéralement la **Pensine** :  
+  > *« Tout seul, c'est impossible. Mais dans ce lieu, il existe un objet qui a été conçu précisément pour recueillir ce qu'on ne peut pas voir... »*  
+  La Pensine n'est plus un accessoire opportuniste : elle devient le catalyseur indispensable sans lequel l'homme ordinaire échoue.
+* **L'impact spectateur** :
+  - Disparition de toute posture condescendante ou performative.
+  - Montée en tension dramatique (le public s'inquiète pour lui, l'empathie est totale).
+  - Soulagement et émerveillement décuplés lorsque la scène de Quidditch émerge enfin dans l'eau.
+
+### Piste 2 : Le Retourneur de Temps comme Outil de la Seconde Chance
+*Positionnement : Outil de secours poétique en cas de blocage ou d'échec sur une expérience.*
+
+* **Le besoin dramaturgique** : Donner une justification scénique et narrative forte au Retourneur de Temps (déjà répertorié parmi les objets clés du Wizarding World).
+* **La mécanique de seconde chance** :
+  1. Une tentative échoue explicitement (mauvaise carte, prédiction discordante, blocage).
+  2. L'Agent refuse de tricher ou de dissimuler l'erreur. Il constate l'impasse.
+  3. Il se tourne vers le Retourneur de Temps exposé sur l'étagère :  
+     > *« Dans ce monde, le présent n'est peut-être qu'une des versions de l'histoire... »*
+  4. Il active le sablier (fond sonore de tic-tac inversé ou respiration).
+  5. La seconde tentative réussit d'une façon impossible qui révèle que l'échec initial était en réalité un jalon nécessaire et prédestiné de la boucle temporelle.
+* **L'impact narratif** : Écho direct au Tome 3 (*Le Prisonnier d'Azkaban*). Interroge les lois du destin, du temps et du libre arbitre.
+* **L'impact spectateur** : Effet vertigineux (*« mindfuck »* temporel). Le malaise initial de l'échec se métamorphose en une sidération intellectuelle et poétique.
