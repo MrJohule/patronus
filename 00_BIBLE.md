@@ -1,5 +1,6 @@
-# 🎩 PATRONUS — Bible du spectacle
+# 🎩 DERNIÈRE VISITE (Projet Patronus) — Bible du spectacle
 > Document de référence permanente. Ne décrit pas comment construire le spectacle, mais ce qu'il est.
+> *Titre officiel de scène : **Dernière Visite** (Patronus reste le nom de code du projet et du dépôt).*
 
 ---
 

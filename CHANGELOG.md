@@ -48,3 +48,4 @@
 | 2026-11-05 | S03 & S04 — immersion au "JE" dans la Pensine, comédie baguette Patronus, nuances du vertige magique et compilation PDF du livret |
 | 2026-11-26 | Analyse dramaturgique : incubation des pistes d'échec initiatique (Option 3 : hubris inaugural Acte III) et du Retourneur de Temps comme seconde chance |
 | 2026-11-26 | Structure v2 mise à jour : Acte III refondu avec échec inaugural (mur cognitif B), Retourneur de Temps métaphorique et pivot d'échelle vers la Pensine |
+| 2026-11-26 | Décision artistique : adoption du titre officiel de scène "Dernière Visite" (Patronus maintenu comme nom de code du projet), mise à jour Bible, Roadmap et couverture livret PDF |
